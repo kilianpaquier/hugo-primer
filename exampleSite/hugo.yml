@@ -33,6 +33,14 @@ menus:
       url: https://github.com/kilianpaquier/hugo-primer
       weight: 15
 
+    - identifier: gitlab
+      params:
+        aria_label: GitLab project link
+      name: "@kilianpaquier/hugo-primer"
+      pre: https://raw.githubusercontent.com/simple-icons/simple-icons/refs/heads/develop/icons/gitlab.svg
+      url: https://gitlab.com/kilianpaquier/hugo-primer
+      weight: 20
+
 params:
   hugo_primer:
     favicon: /logo/10-rounded.webp
