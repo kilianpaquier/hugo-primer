@@ -1,3 +1,16 @@
+## [1.5.1](https://gitlab.com/kilianpaquier/hugo-primer/compare/v1.5.0...v1.5.1) (2026-12-07)
+
+### Chores
+
+* **deps:** update dependency @primer/react to v38.47.0 ([f5918bb](https://gitlab.com/kilianpaquier/hugo-primer/commit/f5918bb7f8cffe95d2e64dddcf7f68d963087ecf))
+* **deps:** update dependency dompurify to v3.5.0 [security] ([c243581](https://gitlab.com/kilianpaquier/hugo-primer/commit/c2435811711cfef2a71f33e2b2ef3dbded3573c3))
+* **links:** add GitLab URL link ([269e7ac](https://gitlab.com/kilianpaquier/hugo-primer/commit/269e7ac1f380a6aeaa45fc668536f6ee1fb8acf6))
+
+### Continuous Integration
+
+* **layout:** regenerate kickr layout ([064a5c4](https://gitlab.com/kilianpaquier/hugo-primer/commit/064a5c4b2c923829f4470b48b4524dc6964e3bb9))
+* **layout:** regenerate kickr layout ([eef006a](https://gitlab.com/kilianpaquier/hugo-primer/commit/eef006a87f80005f4014183ca9a36f5f907cfa09))
+
 ## [1.5.0](https://gitlab.com/kilianpaquier/hugo-primer/compare/v1.4.3...v1.5.0) (2026-11-27)
 
 ### Features
